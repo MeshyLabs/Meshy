@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Meshy — Privacy Policy & Support</title>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: #070b14;
+      color: #e2e8f0;
+      line-height: 1.65;
+      margin: 0;
+      padding: 24px 16px;
+    }
+    .container {
+      max-width: 760px;
+      margin: 0 auto;
+      background: #0f172a;
+      border: 1px solid #1e293b;
+      border-radius: 16px;
+      padding: 32px 28px;
+    }
+    h1 {
+      color: #00f5d4;
+      font-size: 1.9rem;
+      margin-top: 0;
+    }
+    h2 {
+      color: #38bdf8;
+      font-size: 1.25rem;
+      margin-top: 28px;
+      border-bottom: 1px solid #1e293b;
+      padding-bottom: 6px;
+    }
+    p, li {
+      color: #cbd5e1;
+      font-size: 0.98rem;
+    }
+    .badge {
+      display: inline-block;
+      background: rgba(0, 245, 212, 0.12);
+      color: #00f5d4;
+      border: 1px solid rgba(0, 245, 212, 0.35);
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      margin-bottom: 16px;
+    }
+    a {
+      color: #00f5d4;
+    }
+    footer {
+      margin-top: 36px;
+      padding-top: 16px;
+      border-top: 1px solid #1e293b;
+      font-size: 0.85rem;
+      color: #94a3b8;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="badge">Effective Date: December 25, 2026</div>
+    <h1>Meshy — Privacy Policy</h1>
+    <p>
+      <strong>[YOUR LLC NAME, LLC]</strong> ("we," "our," or "us") built <strong>Meshy</strong> as an off-grid, peer-to-peer mesh communication and field utility application. Your privacy is foundational to our architecture: Meshy operates without central user-account servers, cloud message databases, or behavioral tracking.
+    </p>
+
+    <h2>1. Zero Central Servers & Local-Only Data Storage</h2>
+    <p>
+      Meshy does not require you to create an account, submit a phone number, or upload contacts to any cloud server. All application data—including your chosen display nickname, locally generated cryptographic Node ID and keys (stored in your device's secure Keychain/Keystore), chat messages, AES-encrypted room passphrases, saved GPS waypoints, and earned trophies—is stored strictly locally on your device.
+    </p>
+    <ul>
+      <li><strong>Ephemeral Auto-Burn & Panic Wipe:</strong> You retain full control over your local data and may configure automatic message expiration or trigger an immediate Panic Wipe at any time inside the app.</li>
+      <li><strong>Over-the-Air Transmissions:</strong> Messages, waypoints, or Ghost Hunt beacons you choose to transmit are broadcast directly peer-to-peer over Bluetooth Low Energy (BLE), local Wi-Fi networks, or connected third-party LoRa radio hardware (such as Meshtastic, MeshCore, or Reticulum nodes).</li>
+    </ul>
+
+    <h2>2. Device Permissions We Request</h2>
+    <p>Meshy requests access to specific iOS hardware features solely to enable core off-grid functionality:</p>
+    <ul>
+      <li><strong>Bluetooth:</strong> Used exclusively to discover nearby Meshy peers and compatible BLE mesh radios and exchange peer-to-peer messages.</li>
+      <li><strong>Local Network:</strong> Used to connect directly over Wi-Fi to local multi-protocol bridge repeaters (such as a user-hosted Raspberry Pi node).</li>
+      <li><strong>Location (While Using the App):</strong> Used strictly on-device for the Nexus Command GPS Compass Radar, distance/bearing calculations, and optional coordinate sharing. You can enable Grid Fuzzing or Ghost Mode (Receive-Only) at any time to prevent broadcasting your coordinates.</li>
+      <li><strong>Camera & Flashlight (Torch):</strong> Used solely to scan in-person QR codes for cryptographic contact verification and to blink optical Morse Beacon signals via your device's LED flash. No photos or video are recorded or transmitted.</li>
+      <li><strong>Face ID / Biometrics:</strong> Used locally via iOS system authentication if you enable optional App Lock. Biometric data never leaves your device.</li>
+    </ul>
+
+    <h2>3. In-App Purchases</h2>
+    <p>
+      Meshy offers optional one-time unlocks (such as <strong>Nexus Command</strong>) and voluntary developer tips processed securely through Apple's App Store and managed via <strong>RevenueCat</strong>. We do not receive or store your credit card or Apple ID billing credentials. RevenueCat processes anonymous purchase receipt tokens solely to validate entitlements and enable the <strong>Restore Purchases</strong> feature.
+    </p>
+
+    <h2>4. Third-Party Analytics & Advertising</h2>
+    <p>
+      Meshy contains <strong>no third-party advertising SDKs</strong>, does not sell or rent user data, and does not track you across other companies' apps or websites.
+    </p>
+
+    <h2>5. Children's Privacy</h2>
+    <p>
+      Meshy does not knowingly collect personal information from children under 13. Because no personal data is collected or transmitted to our servers, parents and guardians retain complete control over local device usage.
+    </p>
+
+    <h2>6. App Support & Contact Us</h2>
+    <p>
+      If you have questions about this Privacy Policy, need assistance with Meshy, or want help configuring a local mesh bridge, please contact us at:
+    </p>
+    <p>
+      <strong>[KameGear, LLC]</strong><br />
+      Email: <a href="mailto:[Info@kamegear.com]">[support@yourdomain.com]</a>
+    </p>
+
+    <footer>
+      &copy; 2026 [KameGear, LLC]. All rights reserved.
+    </footer>
+  </div>
+</body>
+</html>
